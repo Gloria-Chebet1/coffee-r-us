@@ -70,3 +70,18 @@ coffee-r-us/
 - json-server
 - Vitest
 - React Testing Library
+
+
+## Known Limitations
+- Data is stored in db.json and resets if the file is deleted
+- No user authentication on the Admin Portal
+- json-server must be running for the app to fetch data
+- Shop page requires json-server to be running locally to display products
+- Live demo only shows Home and Admin Portal pages due to json-server not being hosted online
+
+
+## Live Demo
+https://magnificent-khapse-eb7958.netlify.app
+
+> **Note:** The live demo shows the Home and Admin Portal pages. 
+> To see the full app including the Shop page, clone the repo and run locally following the setup instructions above.
